@@ -1,0 +1,160 @@
+<html>
+<head>
+<title>TestNG:  Test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>16/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Wed Oct 22 16:30:31 IST 2025</td>
+</tr>
+<tr><td>Total time:</td><td>148 seconds (148773 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='testCases.TestCase_01_01_EnteringRequiredValuesInHomePage.enterDetails()'><b>enterDetails</b><br>Test class: testCases.TestCase_01_01_EnteringRequiredValuesInHomePage</td>
+<td></td>
+<td>8</td>
+<td>testCases.TestCase_01_01_EnteringRequiredValuesInHomePage@710f4dc7</td></tr>
+<tr>
+<td title='testCases.TestCase_03_05_EMICalculator_ValidatingInterestRateSlider.validateInterestRateSlider()'><b>validateInterestRateSlider</b><br>Test class: testCases.TestCase_03_05_EMICalculator_ValidatingInterestRateSlider</td>
+<td></td>
+<td>6</td>
+<td>testCases.TestCase_03_05_EMICalculator_ValidatingInterestRateSlider@544fa968</td></tr>
+<tr>
+<td title='testCases.TestCase_03_02_EMICalculator_ValidatingLoanAmountSlider.validateLoanAmountSlider()'><b>validateLoanAmountSlider</b><br>Test class: testCases.TestCase_03_02_EMICalculator_ValidatingLoanAmountSlider</td>
+<td></td>
+<td>6</td>
+<td>testCases.TestCase_03_02_EMICalculator_ValidatingLoanAmountSlider@4c178a76</td></tr>
+<tr>
+<td title='testCases.TestCase_03_10_EMICalculator_ValidatingFeesAndChargesTextBox.validateFeesAndChargesTextBox()'><b>validateFeesAndChargesTextBox</b><br>Test class: testCases.TestCase_03_10_EMICalculator_ValidatingFeesAndChargesTextBox</td>
+<td></td>
+<td>7</td>
+<td>testCases.TestCase_03_10_EMICalculator_ValidatingFeesAndChargesTextBox@24313fcc</td></tr>
+<tr>
+<td title='testCases.TestCase_03_08_EMICalculator_ValidatingLoanTenureSlider.validateLoanTenureSlider()'><b>validateLoanTenureSlider</b><br>Test class: testCases.TestCase_03_08_EMICalculator_ValidatingLoanTenureSlider</td>
+<td></td>
+<td>7</td>
+<td>testCases.TestCase_03_08_EMICalculator_ValidatingLoanTenureSlider@7770f470</td></tr>
+<tr>
+<td title='testCases.TestCase_03_01_EMICalculator_ValidatingLoanAmountTextBox.validateLoanAmountTextBox()'><b>validateLoanAmountTextBox</b><br>Test class: testCases.TestCase_03_01_EMICalculator_ValidatingLoanAmountTextBox</td>
+<td></td>
+<td>6</td>
+<td>testCases.TestCase_03_01_EMICalculator_ValidatingLoanAmountTextBox@b2c9a9c</td></tr>
+<tr>
+<td title='testCases.TestCase_03_03_EMICalculator_ScaleChangeForLoanAmountTextBoxAndSlider.validatingDataFlowBetweenLoanAmountSliderAndTextBox()'><b>validatingDataFlowBetweenLoanAmountSliderAndTextBox</b><br>Test class: testCases.TestCase_03_03_EMICalculator_ScaleChangeForLoanAmountTextBoxAndSlider</td>
+<td></td>
+<td>7</td>
+<td>testCases.TestCase_03_03_EMICalculator_ScaleChangeForLoanAmountTextBoxAndSlider@fa4c865</td></tr>
+<tr>
+<td title='testCases.TestCase_03_04_EMICalculator_ValidatingInterestRateTextBox.validateInterestRateTextBox()'><b>validateInterestRateTextBox</b><br>Test class: testCases.TestCase_03_04_EMICalculator_ValidatingInterestRateTextBox</td>
+<td></td>
+<td>6</td>
+<td>testCases.TestCase_03_04_EMICalculator_ValidatingInterestRateTextBox@3bd82cf5</td></tr>
+<tr>
+<td title='testCases.TestCase_02_01_StoringTheYearTableInExcel.storeTable()'><b>storeTable</b><br>Test class: testCases.TestCase_02_01_StoringTheYearTableInExcel</td>
+<td></td>
+<td>20</td>
+<td>testCases.TestCase_02_01_StoringTheYearTableInExcel@2362f559</td></tr>
+<tr>
+<td title='testCases.TestCase_03_07_EMICalculator_ValidatingLoanTenureTextBox.validateLoanTenureTextBox()'><b>validateLoanTenureTextBox</b><br>Test class: testCases.TestCase_03_07_EMICalculator_ValidatingLoanTenureTextBox</td>
+<td></td>
+<td>6</td>
+<td>testCases.TestCase_03_07_EMICalculator_ValidatingLoanTenureTextBox@d35dea7</td></tr>
+<tr>
+<td title='testCases.TestCase_01_02_DisplayingTheEMIPaymentTable.displayResult()'><b>displayResult</b><br>Test class: testCases.TestCase_01_02_DisplayingTheEMIPaymentTable</td>
+<td></td>
+<td>2</td>
+<td>testCases.TestCase_01_02_DisplayingTheEMIPaymentTable@7817fd62</td></tr>
+<tr>
+<td title='testCases.TestCase_03_06_EMICalculator_ScaleChangeForInterestRateTextBoxAndSlider.validatingDataFlowBetweenInterestRateSliderAndTextBox()'><b>validatingDataFlowBetweenInterestRateSliderAndTextBox</b><br>Test class: testCases.TestCase_03_06_EMICalculator_ScaleChangeForInterestRateTextBoxAndSlider</td>
+<td></td>
+<td>7</td>
+<td>testCases.TestCase_03_06_EMICalculator_ScaleChangeForInterestRateTextBoxAndSlider@247bddad</td></tr>
+<tr>
+<td title='testCases.TestCase_03_37_EMICalculator_ValidationForYearAndMonthOption.validatingDataFlowBetweenYearAndMonthButton()'><b>validatingDataFlowBetweenYearAndMonthButton</b><br>Test class: testCases.TestCase_03_37_EMICalculator_ValidationForYearAndMonthOption</td>
+<td></td>
+<td>6</td>
+<td>testCases.TestCase_03_37_EMICalculator_ValidationForYearAndMonthOption@41a2befb</td></tr>
+<tr>
+<td title='testCases.TestCase_03_09_EMICalculator_ScaleChangeForLoanTenureTextBoxAndSlider.validatingDataFlowBetweenLoanTenureSliderAndTextBox()'><b>validatingDataFlowBetweenLoanTenureSliderAndTextBox</b><br>Test class: testCases.TestCase_03_09_EMICalculator_ScaleChangeForLoanTenureTextBoxAndSlider</td>
+<td></td>
+<td>7</td>
+<td>testCases.TestCase_03_09_EMICalculator_ScaleChangeForLoanTenureTextBoxAndSlider@5e5d171f</td></tr>
+<tr>
+<td title='testCases.TestCase_03_12_EMICalculator_ScaleChangeForFeesAndChargesTextBoxAndSlider.validatingDataFlowBetweenFeesAndChargesSliderAndTextBox()'><b>validatingDataFlowBetweenFeesAndChargesSliderAndTextBox</b><br>Test class: testCases.TestCase_03_12_EMICalculator_ScaleChangeForFeesAndChargesTextBoxAndSlider</td>
+<td></td>
+<td>7</td>
+<td>testCases.TestCase_03_12_EMICalculator_ScaleChangeForFeesAndChargesTextBoxAndSlider@77f1baf5</td></tr>
+<tr>
+<td title='testCases.TestCase_03_11_EMICalculator_ValidatingFeesAndChargesSlider.validateFeesAndChargesSlider()'><b>validateFeesAndChargesSlider</b><br>Test class: testCases.TestCase_03_11_EMICalculator_ValidatingFeesAndChargesSlider</td>
+<td></td>
+<td>6</td>
+<td>testCases.TestCase_03_11_EMICalculator_ValidatingFeesAndChargesSlider@7d20d0b</td></tr>
+</table><p>
+</body>
+</html>

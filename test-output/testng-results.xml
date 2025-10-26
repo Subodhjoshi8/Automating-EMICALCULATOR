@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="16" passed="16" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-22T16:30:31 IST" name="Suite" finished-at="2025-10-22T16:33:00 IST" duration-ms="148773">
+    <groups>
+    </groups>
+    <test started-at="2025-10-22T16:30:31 IST" name="Test" finished-at="2025-10-22T16:33:00 IST" duration-ms="148773">
+      <class name="testCases.TestCase_03_01_EMICalculator_ValidatingLoanAmountTextBox">
+        <test-method signature="validateLoanAmountTextBox()[pri:0, instance:testCases.TestCase_03_01_EMICalculator_ValidatingLoanAmountTextBox@b2c9a9c]" started-at="2025-10-22T16:31:21 IST" name="validateLoanAmountTextBox" finished-at="2025-10-22T16:31:27 IST" duration-ms="6512" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateLoanAmountTextBox -->
+      </class> <!-- testCases.TestCase_03_01_EMICalculator_ValidatingLoanAmountTextBox -->
+      <class name="testCases.TestCase_02_01_StoringTheYearTableInExcel">
+        <test-method signature="storeTable()[pri:0, instance:testCases.TestCase_02_01_StoringTheYearTableInExcel@2362f559]" started-at="2025-10-22T16:31:00 IST" name="storeTable" finished-at="2025-10-22T16:31:20 IST" duration-ms="20246" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- storeTable -->
+      </class> <!-- testCases.TestCase_02_01_StoringTheYearTableInExcel -->
+      <class name="testCases.TestCase_03_04_EMICalculator_ValidatingInterestRateTextBox">
+        <test-method signature="validateInterestRateTextBox()[pri:0, instance:testCases.TestCase_03_04_EMICalculator_ValidatingInterestRateTextBox@3bd82cf5]" started-at="2025-10-22T16:31:41 IST" name="validateInterestRateTextBox" finished-at="2025-10-22T16:31:47 IST" duration-ms="6123" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateInterestRateTextBox -->
+      </class> <!-- testCases.TestCase_03_04_EMICalculator_ValidatingInterestRateTextBox -->
+      <class name="testCases.TestCase_03_08_EMICalculator_ValidatingLoanTenureSlider">
+        <test-method signature="validateLoanTenureSlider()[pri:0, instance:testCases.TestCase_03_08_EMICalculator_ValidatingLoanTenureSlider@7770f470]" started-at="2025-10-22T16:32:09 IST" name="validateLoanTenureSlider" finished-at="2025-10-22T16:32:16 IST" duration-ms="7926" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateLoanTenureSlider -->
+      </class> <!-- testCases.TestCase_03_08_EMICalculator_ValidatingLoanTenureSlider -->
+      <class name="testCases.TestCase_01_01_EnteringRequiredValuesInHomePage">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:testCases.TestCase_01_01_EnteringRequiredValuesInHomePage@710f4dc7]" started-at="2025-10-22T16:30:32 IST" name="setUp" finished-at="2025-10-22T16:30:48 IST" duration-ms="16413" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="enterDetails()[pri:0, instance:testCases.TestCase_01_01_EnteringRequiredValuesInHomePage@710f4dc7]" started-at="2025-10-22T16:30:49 IST" name="enterDetails" finished-at="2025-10-22T16:30:57 IST" duration-ms="8436" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- enterDetails -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TestCase_01_01_EnteringRequiredValuesInHomePage@710f4dc7]" started-at="2025-10-22T16:32:52 IST" name="tearDown" finished-at="2025-10-22T16:33:00 IST" duration-ms="7918" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TestCase_01_01_EnteringRequiredValuesInHomePage -->
+      <class name="testCases.TestCase_03_07_EMICalculator_ValidatingLoanTenureTextBox">
+        <test-method signature="validateLoanTenureTextBox()[pri:0, instance:testCases.TestCase_03_07_EMICalculator_ValidatingLoanTenureTextBox@d35dea7]" started-at="2025-10-22T16:32:02 IST" name="validateLoanTenureTextBox" finished-at="2025-10-22T16:32:08 IST" duration-ms="6608" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateLoanTenureTextBox -->
+      </class> <!-- testCases.TestCase_03_07_EMICalculator_ValidatingLoanTenureTextBox -->
+      <class name="testCases.TestCase_03_09_EMICalculator_ScaleChangeForLoanTenureTextBoxAndSlider">
+        <test-method signature="validatingDataFlowBetweenLoanTenureSliderAndTextBox()[pri:0, instance:testCases.TestCase_03_09_EMICalculator_ScaleChangeForLoanTenureTextBoxAndSlider@5e5d171f]" started-at="2025-10-22T16:32:17 IST" name="validatingDataFlowBetweenLoanTenureSliderAndTextBox" finished-at="2025-10-22T16:32:24 IST" duration-ms="7022" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validatingDataFlowBetweenLoanTenureSliderAndTextBox -->
+      </class> <!-- testCases.TestCase_03_09_EMICalculator_ScaleChangeForLoanTenureTextBoxAndSlider -->
+      <class name="testCases.TestCase_03_37_EMICalculator_ValidationForYearAndMonthOption">
+        <test-method signature="validatingDataFlowBetweenYearAndMonthButton()[pri:0, instance:testCases.TestCase_03_37_EMICalculator_ValidationForYearAndMonthOption@41a2befb]" started-at="2025-10-22T16:32:45 IST" name="validatingDataFlowBetweenYearAndMonthButton" finished-at="2025-10-22T16:32:52 IST" duration-ms="6627" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validatingDataFlowBetweenYearAndMonthButton -->
+      </class> <!-- testCases.TestCase_03_37_EMICalculator_ValidationForYearAndMonthOption -->
+      <class name="testCases.TestCase_03_10_EMICalculator_ValidatingFeesAndChargesTextBox">
+        <test-method signature="validateFeesAndChargesTextBox()[pri:0, instance:testCases.TestCase_03_10_EMICalculator_ValidatingFeesAndChargesTextBox@24313fcc]" started-at="2025-10-22T16:32:24 IST" name="validateFeesAndChargesTextBox" finished-at="2025-10-22T16:32:31 IST" duration-ms="7039" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateFeesAndChargesTextBox -->
+      </class> <!-- testCases.TestCase_03_10_EMICalculator_ValidatingFeesAndChargesTextBox -->
+      <class name="testCases.TestCase_03_05_EMICalculator_ValidatingInterestRateSlider">
+        <test-method signature="validateInterestRateSlider()[pri:0, instance:testCases.TestCase_03_05_EMICalculator_ValidatingInterestRateSlider@544fa968]" started-at="2025-10-22T16:31:47 IST" name="validateInterestRateSlider" finished-at="2025-10-22T16:31:54 IST" duration-ms="6615" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateInterestRateSlider -->
+      </class> <!-- testCases.TestCase_03_05_EMICalculator_ValidatingInterestRateSlider -->
+      <class name="testCases.TestCase_03_11_EMICalculator_ValidatingFeesAndChargesSlider">
+        <test-method signature="validateFeesAndChargesSlider()[pri:0, instance:testCases.TestCase_03_11_EMICalculator_ValidatingFeesAndChargesSlider@7d20d0b]" started-at="2025-10-22T16:32:31 IST" name="validateFeesAndChargesSlider" finished-at="2025-10-22T16:32:38 IST" duration-ms="6205" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateFeesAndChargesSlider -->
+      </class> <!-- testCases.TestCase_03_11_EMICalculator_ValidatingFeesAndChargesSlider -->
+      <class name="testCases.TestCase_03_02_EMICalculator_ValidatingLoanAmountSlider">
+        <test-method signature="validateLoanAmountSlider()[pri:0, instance:testCases.TestCase_03_02_EMICalculator_ValidatingLoanAmountSlider@4c178a76]" started-at="2025-10-22T16:31:27 IST" name="validateLoanAmountSlider" finished-at="2025-10-22T16:31:33 IST" duration-ms="6009" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateLoanAmountSlider -->
+      </class> <!-- testCases.TestCase_03_02_EMICalculator_ValidatingLoanAmountSlider -->
+      <class name="testCases.TestCase_01_02_DisplayingTheEMIPaymentTable">
+        <test-method signature="displayResult()[pri:0, instance:testCases.TestCase_01_02_DisplayingTheEMIPaymentTable@7817fd62]" started-at="2025-10-22T16:30:57 IST" name="displayResult" finished-at="2025-10-22T16:31:00 IST" duration-ms="2854" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- displayResult -->
+      </class> <!-- testCases.TestCase_01_02_DisplayingTheEMIPaymentTable -->
+      <class name="testCases.TestCase_03_06_EMICalculator_ScaleChangeForInterestRateTextBoxAndSlider">
+        <test-method signature="validatingDataFlowBetweenInterestRateSliderAndTextBox()[pri:0, instance:testCases.TestCase_03_06_EMICalculator_ScaleChangeForInterestRateTextBoxAndSlider@247bddad]" started-at="2025-10-22T16:31:54 IST" name="validatingDataFlowBetweenInterestRateSliderAndTextBox" finished-at="2025-10-22T16:32:01 IST" duration-ms="7409" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validatingDataFlowBetweenInterestRateSliderAndTextBox -->
+      </class> <!-- testCases.TestCase_03_06_EMICalculator_ScaleChangeForInterestRateTextBoxAndSlider -->
+      <class name="testCases.TestCase_03_12_EMICalculator_ScaleChangeForFeesAndChargesTextBoxAndSlider">
+        <test-method signature="validatingDataFlowBetweenFeesAndChargesSliderAndTextBox()[pri:0, instance:testCases.TestCase_03_12_EMICalculator_ScaleChangeForFeesAndChargesTextBoxAndSlider@77f1baf5]" started-at="2025-10-22T16:32:38 IST" name="validatingDataFlowBetweenFeesAndChargesSliderAndTextBox" finished-at="2025-10-22T16:32:45 IST" duration-ms="7335" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validatingDataFlowBetweenFeesAndChargesSliderAndTextBox -->
+      </class> <!-- testCases.TestCase_03_12_EMICalculator_ScaleChangeForFeesAndChargesTextBoxAndSlider -->
+      <class name="testCases.TestCase_03_03_EMICalculator_ScaleChangeForLoanAmountTextBoxAndSlider">
+        <test-method signature="validatingDataFlowBetweenLoanAmountSliderAndTextBox()[pri:0, instance:testCases.TestCase_03_03_EMICalculator_ScaleChangeForLoanAmountTextBoxAndSlider@fa4c865]" started-at="2025-10-22T16:31:34 IST" name="validatingDataFlowBetweenLoanAmountSliderAndTextBox" finished-at="2025-10-22T16:31:41 IST" duration-ms="7168" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validatingDataFlowBetweenLoanAmountSliderAndTextBox -->
+      </class> <!-- testCases.TestCase_03_03_EMICalculator_ScaleChangeForLoanAmountTextBoxAndSlider -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
